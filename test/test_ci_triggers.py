@@ -10,8 +10,6 @@ loader reads the key `on` as a boolean.
 
 from pathlib import Path
 
-import pytest
-
 REPO_ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW_DIR = REPO_ROOT / ".github" / "workflows"
 
@@ -84,11 +82,6 @@ def push_branches(triggers):
     return [branches]
 
 
-@pytest.mark.xfail(
-    strict=True,
-    raises=AssertionError,
-    reason="OpenVoiceOS/ovos-PHAL-plugin-alsa#59",
-)
 def test_check_callers_run_on_push_to_dev():
     """Each test and check caller runs on a push to dev, not only on PRs."""
     problems = []
