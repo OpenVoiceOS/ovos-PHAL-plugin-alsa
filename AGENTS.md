@@ -35,9 +35,14 @@ python3 docs/check_examples.py                                       # docs agai
 - Work on a branch and open the pull request against `dev`.
 - `test/test_ci_triggers.py` requires a `push` trigger for `dev` in `build-tests.yml`, `coverage.yml`,
   `license_check.yml`, `lint.yml`, `opm-check.yml` and `repo-health.yml`.
-- A merged pull request to `dev` publishes an alpha (`release_workflow.yml`).
-  A push to `master` publishes a stable release (`publish_stable.yml`).
 - Do not edit `version.py`.
+
+## Releases
+
+- A merged pull request to `dev` publishes an alpha (`release_workflow.yml`).
+  A merge that changes only these files publishes nothing: Markdown files in the root, but not the changelog
+  or a licence, and Markdown pages and images in `docs/`.
+- A push to `master` publishes a stable release (`publish_stable.yml`).
 
 ## Docs
 
