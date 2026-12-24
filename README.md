@@ -69,15 +69,15 @@ It controls the [first mixer control that ALSA lists](docs/loading.md#which-mixe
 
 ## Example
 
-This script sets the volume to half and reads it back.
+This script sets the volume to half and prints the report that the plugin publishes after the change.
 Run it on the device while PHAL runs:
 
 ```python
 from ovos_bus_client import Message, MessageBusClient
 bus = MessageBusClient()
 bus.run_in_thread()
-bus.emit(Message("mycroft.volume.set", {"percent": 0.5}))
-reply = bus.wait_for_response(Message("mycroft.volume.get"))
+reply = bus.wait_for_response(Message("mycroft.volume.set", {"percent": 0.5}),
+                              reply_type="mycroft.volume.get.response")
 print(reply.data if reply else "no reply")
 bus.close()
 ```

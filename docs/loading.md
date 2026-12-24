@@ -13,8 +13,12 @@ It tells you when PHAL loads the plugin and what the plugin does at start.
 
 ## Entry point
 
-The package registers `ovos-PHAL-plugin-alsa` in the `opm.phal` entry point group.
+The package registers the name `ovos-PHAL-plugin-alsa` as a PHAL entry point.
 Use this name as the key in the `PHAL` section of `mycroft.conf`.
+
+Release 0.1.6 registers the name in the `ovos.plugin.phal` group.
+The prereleases after 0.1.6 register it in the `opm.phal` group.
+`ovos-plugin-manager` 2.1.0 and later reads both groups.
 
 ## When the plugin loads
 

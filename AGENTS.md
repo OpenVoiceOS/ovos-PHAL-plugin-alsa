@@ -12,7 +12,7 @@ PHAL plugin that reads, sets and mutes the volume of an ALSA mixer in response t
 | `test/test_alsa.py` | one mixer test, skipped with `@unittest.skip` |
 | `test/test_ci_triggers.py` | checks the push triggers of the CI workflows |
 | `docs/` | user pages and `check_examples.py` |
-| `.github/workflows/` | callers of the shared `OpenVoiceOS/gh-automations` workflows |
+| `.github/workflows/` | callers of the shared `OpenVoiceOS/gh-automations` workflows, and `conventional-label.yml`, which labels pull requests |
 
 ## Setup and tests
 
