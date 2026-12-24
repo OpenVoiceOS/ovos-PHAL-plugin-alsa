@@ -1,40 +1,50 @@
 # Changelog
 
-## [0.1.6a4](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.6a4) (2026-01-23)
+## [0.1.11a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.11a2) (2026-12-24)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.6a3...0.1.6a4)
-
-**Merged pull requests:**
-
-- chore\(deps\): update actions/setup-python action to v6 [\#47](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/47) ([renovate[bot]](https://github.com/apps/renovate))
-
-## [0.1.6a3](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.6a3) (2026-01-23)
-
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.6a2...0.1.6a3)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.11a1...0.1.11a2)
 
 **Merged pull requests:**
 
-- chore\(deps\): update actions/checkout action to v6 [\#44](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/44) ([renovate[bot]](https://github.com/apps/renovate))
+- docs: rewrite the README and add a docs folder [\#65](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/65) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
-## [0.1.6a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.6a2) (2025-12-19)
+## [0.1.11a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.11a1) (2026-12-22)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.6a1...0.1.6a2)
-
-**Merged pull requests:**
-
-- chore\(deps\): update dependency python to 3.14 [\#43](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/43) ([renovate[bot]](https://github.com/apps/renovate))
-
-## [0.1.6a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.6a1) (2025-12-18)
-
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/V0.1.5...0.1.6a1)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.10a1...0.1.11a1)
 
 **Merged pull requests:**
 
-- chore: Configure Renovate [\#42](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/42) ([renovate[bot]](https://github.com/apps/renovate))
+- fix: run test and check callers on pushes to dev [\#60](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/60) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
-## [V0.1.5](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/V0.1.5) (2025-11-05)
+## [0.1.10a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.10a1) (2026-12-22)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.5...V0.1.5)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.9a1...0.1.10a1)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#61](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/61) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- added install instruction [\#9](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/9) ([denics](https://github.com/denics))
+
+## [0.1.9a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.9a1) (2026-06-20)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.8a2...0.1.9a1)
+
+**Merged pull requests:**
+
+- fix: allow json-database 1.x [\#57](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/57) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.1.8a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/0.1.8a2) (2026-06-16)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/V0.1.6...0.1.8a2)
+
+**Merged pull requests:**
+
+- chore: add missing shared CI workflows [\#55](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/55) ([JarbasAl](https://github.com/JarbasAl))
+- fix\(deps\): allow ovos-bus-client 2.x \(widen cap to \<3.0.0\) [\#52](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/pull/52) ([JarbasAl](https://github.com/JarbasAl))
+
+## [V0.1.6](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/tree/V0.1.6) (2026-01-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa/compare/0.1.6...V0.1.6)
 
 
 
